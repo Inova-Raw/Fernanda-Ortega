@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feliz Cumpleaños 18 ✨</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="nebula"><i></i><i></i><i></i></div>
+  <div class="milky"></div>
+  <canvas id="stars"></canvas>
+  <canvas id="fx"></canvas>
+  <div class="flash" id="flash"></div>
+  <div class="vignette"></div>
+
+  <!-- ESCENA 1 · ESPACIO -->
+  <section id="space" class="scene active">
+
+    <div class="cine">
+      <p class="cine-line l1">Hace 18 años…</p>
+      <p class="cine-line l2">nació una estrella destinada a brillar</p>
+    </div>
+
+    <div class="hud" id="hud">
+      <p class="hud-label">Viajando alrededor del Sol</p>
+      <div class="counters">
+        <div class="counter"><span id="days">0</span><small>día / 365</small></div>
+        <div class="sep"></div>
+        <div class="counter"><span id="years">0</span><small>vueltas</small></div>
+      </div>
+      <div class="bar"><i id="bar"></i></div>
+    </div>
+
+    <div class="system-wrap" id="systemWrap">
+      <div class="system" id="system">
+        <div class="belt" id="belt"></div>
+        <div class="trail" id="trail"></div>
+        <div class="sun-wrap">
+          <div class="corona"></div>
+          <div class="sun"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="intro-text" id="introText">
+      <h1>18 vueltas al Sol</h1>
+      <p>6,570 días preparándote para conquistar tus sueños</p>
+      <button id="btnGift" class="btn-gift"><span>🎁 Abrir regalo</span></button>
+    </div>
+  </section>
+
+  <!-- ESCENA 2 · REGALO -->
+  <section id="giftScene" class="scene">
+    <div class="rays"></div>
+    <div class="gift" id="gift">
+      <div class="gift-glow"></div>
+      <div class="gift-lid"><div class="bow"><span></span><span></span></div></div>
+      <div class="gift-box"></div>
+    </div>
+    <p class="gift-text">Tu futuro está a punto de abrirse…</p>
+  </section>
+
+  <!-- ESCENA 3 · GALERÍA -->
+  <section id="gallery" class="scene">
+    <div class="bg-blur" id="bgBlur"></div>
+
+    <header class="g-head">
+      <h2>Feliz Cumpleaños</h2>
+      <span class="age">18</span>
+    </header>
+    <p class="g-sub">Sigue tus sueños</p>
+
+    <div class="stage" id="stage">
+      <div class="card-frame" id="card">
+        <div class="card">
+          <div class="photo" id="photoBox">
+            <img id="photo" alt="Foto de cumpleaños">
+            <div class="holo" id="holo"></div>
+            <div class="progress"><i id="prog"></i></div>
+          </div>
+          <div class="caption">
+            <span class="num" id="num">01 / 06</span>
+            <p id="msg"></p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="controls">
+      <button id="prev" class="nav" aria-label="Anterior">‹</button>
+      <div class="dots" id="dots"></div>
+      <button id="play" class="nav play" aria-label="Pausar">❚❚</button>
+      <button id="next" class="nav" aria-label="Siguiente">›</button>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
